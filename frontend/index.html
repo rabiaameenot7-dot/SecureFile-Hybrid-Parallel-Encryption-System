@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureFile Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>🔐 SecureFile</h2>
+    <p>Hybrid Parallel File Encryption System</p>
+</header>
+
+<main>
+    <section class="card">
+        <h2>Secure File Encryption</h2>
+        <p>Upload your file to secure it.</p>
+
+        <input type="file" id="fileInput">
+
+        <button onclick="encryptFile()">Encrypt File</button>
+        <button onclick="decryptFile()">Decrypt File</button>
+
+        <p id="status">System Ready</p>
+    </section>
+
+    <section class="card">
+        <h2>Security Features</h2>
+        <p>AES-256-GCM Encryption</p>
+        <p>SHA-256 Integrity Verification</p>
+        <p>Tampering Detection</p>
+        <p>OpenMP + MPI Processing</p>
+    </section>
+</main>
+
+<footer>
+    <p>SecureFile | Hybrid PDC + Cybersecurity Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
